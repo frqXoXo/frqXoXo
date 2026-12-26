@@ -29,7 +29,7 @@
 
 ```text
 Major      : Informatics Engineering
-Focus      : Cybersecurity | Network Engineering | Digital Forensics
+Focus      : Cybersecurity | Network Engineering | Software Engineer
 Status     : Learning, building, and documenting
 ```
 
