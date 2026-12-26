@@ -94,19 +94,3 @@ My goal is to continuously develop my technical skills and pursue a career as a 
 </div>
 
 ---
-
-<div align="center">
-
-```text
-┌───────────────────────────────────────────────────────────┐
-│                                                           │
-│   Stay curious. Keep learning. Build securely.            │
-│                                                           │
-│   Security is a process, not a destination.                │
-│                                                           │
-└───────────────────────────────────────────────────────────┘
-```
-
-`frqXoXo@github:~$ exit 0`
-
-</div>
