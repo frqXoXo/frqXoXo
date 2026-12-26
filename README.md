@@ -52,6 +52,24 @@ My goal is to continuously develop my technical skills and pursue a career as a 
 
 ---
 
+### `$ cat tryhackme_stats.txt`
+
+<div align="center">
+
+<a href="https://tryhackme.com/p/neoxer">
+  <img src="https://cdn-images.tryhackme.com/public-profile/neoxer/badge-dark-441ce16428cb.png" 
+       alt="neoxer's TryHackMe badge" 
+       width="400" />
+</a>
+
+<br>
+
+`[ HANDS-ON LABS ]` · `[ CTF CHALLENGES ]` · `[ SECURITY TRAINING ]`
+
+</div>
+
+---
+
 ### `$ cat connect.txt`
 
 <div align="center">
